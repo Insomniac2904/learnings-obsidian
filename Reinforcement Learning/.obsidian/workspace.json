@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "25f6755851e3fbd6",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee5f743c36fb8b25",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "152ccf6a22077323",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "245a39f4f9441903",
+    "type": "split",
+    "children": [
+      {
+        "id": "98d12c877d7e7d40",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7001b30c93be88d8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "438628de90b83b47",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e0887aea19c43916",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "93f194da11d388c8",
+    "type": "split",
+    "children": [
+      {
+        "id": "36202eda1cd033bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e3f5ac7f375ba205",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Lecture 2, Imitation Learning and Introduction to Policy Gradients.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Lecture 2, Imitation Learning and Introduction to Policy Gradients"
+            }
+          },
+          {
+            "id": "5a7d4d4531ce0d5e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "021c9464adaddeb0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0971191bd2c03e13",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b85a3e0346ebe8f2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "a47a7bd9720e41d2",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "gemini-scribe:Gemini Scribe: Agent Mode": false
+    }
+  },
+  "active": "7001b30c93be88d8",
+  "lastOpenFiles": [
+    "reinforcement learning/Lecture 1, Introduction to Deep Reinforcement Learning.md",
+    "Untitled.md",
+    "reinforcement learning/Lecture 2, Imitation Learning and Introduction to Policy Gradients.md",
+    "LLMS",
+    "gemini-scribe/Prompts/example-expert.md",
+    "reinforcement learning",
+    "gemini-scribe/Agent-Sessions",
+    "Untitled.base",
+    "gemini-scribe/Prompts",
+    "gemini-scribe",
+    "Lec 1 Intro",
+    "Untitled.canvas",
+    "Untitled 1.base",
+    "Welcome.md"
+  ]
+}
